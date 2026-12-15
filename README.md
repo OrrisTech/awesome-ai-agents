@@ -1366,6 +1366,7 @@ production-ready LLM applications.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads; connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [YYLO](https://github.com/yylo-dev/yylo) - Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries; isolates each task in a dedicated branch/worktree.
 - [OpenMagic](https://github.com/Kalmuraee/OpenMagic) - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language evidence-based health directory (8 live site editions + 7 gateway locales), 5 installable `SKILL.md` clinical and nutrition skills, zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), and 41 free browser-private clinical calculators (CC BY 4.0, informational/non-diagnostic).
 
 ## Contribution
 
