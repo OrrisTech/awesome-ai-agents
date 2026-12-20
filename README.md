@@ -1366,6 +1366,7 @@ production-ready LLM applications.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads; connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [YYLO](https://github.com/yylo-dev/yylo) - Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries; isolates each task in a dedicated branch/worktree.
 - [OpenMagic](https://github.com/Kalmuraee/OpenMagic) - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
+- [ReMynd](https://remyndai.com) - Mac과 AI 에이전트에 로컬 포토그래픽 메모리를 제공하는 macOS 데스크톱 앱. 활성 창 캡처와 Mac 로컬 음성 전사를 지원하며 기본적으로 사용자 컴퓨터에 저장됩니다.
 
 ## Contribution
 
