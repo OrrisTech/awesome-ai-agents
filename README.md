@@ -1366,6 +1366,7 @@ production-ready LLM applications.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads; connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [YYLO](https://github.com/yylo-dev/yylo) - Open-source command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries; isolates each task in a dedicated branch/worktree.
 - [OpenMagic](https://github.com/Kalmuraee/OpenMagic) - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
+- - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free live crypto news ranked by market impact, with search, topic pages, a daily AI digest, and a remote MCP server so AI agents can read the news without an API key.
 
 ## Contribution
 
